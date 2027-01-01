@@ -34,7 +34,8 @@
     "eslint-config-next": "16.4.2",
     "heroicons": "^2.2.0",
     "tailwindcss": "^4.3.3",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vibegarden": "^0.6.23"
   },
   "ignoreScripts": [
     "sharp",

@@ -30,6 +30,7 @@
         "heroicons": "^2.2.0",
         "tailwindcss": "^4.3.3",
         "typescript": "^6.0.3",
+        "vibegarden": "^0.6.23",
       },
     },
   },
@@ -941,6 +942,8 @@
     "update-browserslist-db": ["update-browserslist-db@1.3.4", "", { "dependencies": { "escalade": "^3.2.0", "picocolors": "^1.1.1" }, "peerDependencies": { "browserslist": ">= 4.21.0" }, "bin": { "update-browserslist-db": "cli.js" } }, "sha512-t8wonIOdQyOjtPd2VktlBu6QjTVTks6v8bSi7kd0r2Vll8TK1JYDZtRRdbmCHOAMphkZgrzK+L+vXK4pyZ8t4A=="],
 
     "uri-js": ["uri-js@4.4.1", "", { "dependencies": { "punycode": "^2.1.0" } }, "sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg=="],
+
+    "vibegarden": ["vibegarden@0.6.23", "", { "dependencies": { "typescript": "^6.0.3" }, "bin": { "vibegarden": "bin/vibegarden.mjs" } }, "sha512-Mg9vyD2VpDUIzcTQNrplGR8reN/8B0m82MYOC2cBHZN/4U2qjb6X9+IdENphRL317MHW+Moie1CBY+mN/sdOWw=="],
 
     "which": ["which@2.0.2", "", { "dependencies": { "isexe": "^2.0.0" }, "bin": { "node-which": "./bin/node-which" } }, "sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA=="],
 
